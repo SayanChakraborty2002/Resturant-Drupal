@@ -1,0 +1,11 @@
+uuid: 73b2ddb1-84b3-443d-ac76-7cb76c0f9061
+langcode: en
+status: true
+dependencies:
+  module:
+    - shortcut
+id: shortcut.token
+label: Token
+description: null
+targetEntityType: shortcut
+cache: true

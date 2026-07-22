@@ -1,0 +1,37 @@
+uuid: a0585ce8-93d4-407d-9720-563a66a3b651
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_home_banner
+    - node.type.home_page
+    - paragraphs.paragraphs_type.home_page_banner
+  module:
+    - entity_reference_revisions
+id: node.home_page.field_home_banner
+field_name: field_home_banner
+entity_type: node
+bundle: home_page
+label: 'Home Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      home_page_banner: home_page_banner
+    negate: 0
+    target_bundles_drag_drop:
+      about_banner:
+        weight: 4
+        enabled: false
+      chef_banner:
+        weight: 5
+        enabled: false
+      home_page_banner:
+        weight: 6
+        enabled: true
+field_type: entity_reference_revisions

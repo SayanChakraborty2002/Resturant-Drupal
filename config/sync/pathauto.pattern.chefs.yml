@@ -1,0 +1,23 @@
+uuid: d04f9cf3-a267-4bd7-bc50-ba0a80e3549e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.chefprofile
+  module:
+    - node
+id: chefs
+label: Chefs
+type: 'canonical_entities:node'
+pattern: '/chef/[node:title]'
+selection_criteria:
+  237eacb0-8db2-441a-b079-3b761e04b733:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      chefprofile: chefprofile
+selection_logic: and
+weight: -5
+relationships: {  }

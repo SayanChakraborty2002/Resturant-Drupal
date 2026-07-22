@@ -1,0 +1,31 @@
+uuid: 2a760fac-d29b-48ab-aee3-40b6baa6a0d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_chef_banner
+    - node.type.chefprofile
+    - paragraphs.paragraphs_type.chef_banner
+  module:
+    - entity_reference_revisions
+id: node.chefprofile.field_chef_banner
+field_name: field_chef_banner
+entity_type: node
+bundle: chefprofile
+label: Chef-Banner
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      chef_banner: chef_banner
+    negate: 0
+    target_bundles_drag_drop:
+      chef_banner:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

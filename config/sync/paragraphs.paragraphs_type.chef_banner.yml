@@ -1,0 +1,10 @@
+uuid: 9694d3a4-7632-4d42-86e7-2935e3a331af
+langcode: en
+status: true
+dependencies: {  }
+id: chef_banner
+label: 'Chef Banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

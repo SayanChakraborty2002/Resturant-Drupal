@@ -1,0 +1,30 @@
+uuid: cbe5a98f-441e-4f39-9310-df4717fa0c31
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - image
+    - paragraphs
+id: paragraph.field_about_banner_image
+field_name: field_about_banner_image
+entity_type: paragraph
+type: image
+settings:
+  target_type: file
+  display_field: false
+  display_default: true
+  uri_scheme: public
+  default_image:
+    uuid: 0ddb646e-1449-46dc-a5d9-6df8e1501c90
+    alt: ''
+    title: ''
+    width: 204
+    height: 192
+module: image
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

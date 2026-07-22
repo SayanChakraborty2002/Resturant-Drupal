@@ -1,0 +1,47 @@
+uuid: 7c6ccfa9-0338-4749-b72a-1425de04e8ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.chefprofile.field_chef_banner
+    - field.field.node.chefprofile.field_gallery
+    - field.field.node.chefprofile.field_speciality
+    - node.type.chefprofile
+  module:
+    - entity_reference_revisions
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.chefprofile.teaser
+targetEntityType: node
+bundle: chefprofile
+mode: teaser
+content:
+  field_chef_banner:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_speciality:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_gallery: true

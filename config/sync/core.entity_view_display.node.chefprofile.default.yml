@@ -1,0 +1,53 @@
+uuid: 59ec85ea-49e0-42ff-9a7e-376fbe5145b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.chefprofile.field_chef_banner
+    - field.field.node.chefprofile.field_gallery
+    - field.field.node.chefprofile.field_speciality
+    - node.type.chefprofile
+  module:
+    - blazy
+    - entity_reference_revisions
+    - user
+id: node.chefprofile.default
+targetEntityType: node
+bundle: chefprofile
+mode: default
+content:
+  field_chef_banner:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_gallery:
+    type: blazy_entity
+    label: hidden
+    settings:
+      view_mode: media_library
+      grid: '3'
+      grid_medium: '2'
+      grid_small: '1'
+      style: column
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_speciality:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

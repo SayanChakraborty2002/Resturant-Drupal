@@ -1,0 +1,8 @@
+uuid: 56ca4964-153b-4f36-bf65-f71a8da58ab3
+langcode: en
+status: true
+dependencies: {  }
+id: single_image_banner
+label: 'Single Image Banner'
+revision: false
+description: null

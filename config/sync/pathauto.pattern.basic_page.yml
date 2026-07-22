@@ -1,0 +1,23 @@
+uuid: 846569ee-e165-4357-abc7-4191802fb56d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.page
+  module:
+    - node
+id: basic_page
+label: basic-page
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  e1575ed9-e98c-4e76-a43f-7b7e174f325f:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      page: page
+selection_logic: and
+weight: -5
+relationships: {  }

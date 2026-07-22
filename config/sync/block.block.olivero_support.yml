@@ -1,0 +1,23 @@
+uuid: bdd92b64-0a83-4f65-95d5-b45c8b489901
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:854ba292-b927-4794-9c15-a5960f944f04'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_support
+theme: olivero
+region: footer_top
+weight: 0
+provider: null
+plugin: 'block_content:854ba292-b927-4794-9c15-a5960f944f04'
+settings:
+  id: 'block_content:854ba292-b927-4794-9c15-a5960f944f04'
+  label: Support
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

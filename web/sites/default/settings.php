@@ -1,5 +1,13 @@
 <?php
 
+
+$settings['config_sync_directory'] = '../config/sync';
+
+$config['config_split.config_split.local']['status'] = FALSE;
+$config['config_split.config_split.dev']['status'] = TRUE;
+
+
+
 // phpcs:ignoreFile
 
 // DDEV-created Drupal 10 settings.php from upstream default.settings.php

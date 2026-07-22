@@ -1,0 +1,41 @@
+uuid: c764c1b0-d3ce-40ad-a480-a7b393673f7d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.home_page_banner.field_home_banner_image
+    - field.field.paragraph.home_page_banner.field_link
+    - image.style.slick_media
+    - paragraphs.paragraphs_type.home_page_banner
+  module:
+    - image
+    - link
+id: paragraph.home_page_banner.default
+targetEntityType: paragraph
+bundle: home_page_banner
+mode: default
+content:
+  field_home_banner_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: slick_media
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

@@ -1,0 +1,72 @@
+uuid: 3cfe3f58-a66e-4511-a234-f795d74a323e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.recipes.field_description
+    - field.field.node.recipes.field_dish_image
+    - field.field.node.recipes.field_ingredients
+    - field.field.node.recipes.field_meal_type
+    - field.field.node.recipes.field_methods
+    - image.style.recipe
+    - node.type.recipes
+  module:
+    - blazy
+    - image
+    - text
+    - user
+id: node.recipes.default
+targetEntityType: node
+bundle: recipes
+mode: default
+content:
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_dish_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: recipe
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_ingredients:
+    type: blazy_title
+    label: above
+    settings:
+      delimiter: '|'
+      tag: small
+      break: false
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_meal_type:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_methods:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
