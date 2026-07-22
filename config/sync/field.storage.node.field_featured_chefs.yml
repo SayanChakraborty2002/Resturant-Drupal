@@ -1,0 +1,19 @@
+uuid: 2790d90b-59b3-4dc1-b729-1a6589f2d0a7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_featured_chefs
+field_name: field_featured_chefs
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 2
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

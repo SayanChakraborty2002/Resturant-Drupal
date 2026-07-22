@@ -1,0 +1,9 @@
+uuid: beda45a8-7414-4f7a-ac3f-3bc12cb4bade
+langcode: en
+status: true
+dependencies: {  }
+name: 'meal type'
+vid: meal_type
+description: null
+weight: 0
+new_revision: false

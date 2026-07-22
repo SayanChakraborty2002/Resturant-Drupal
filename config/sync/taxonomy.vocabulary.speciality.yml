@@ -1,0 +1,9 @@
+uuid: c6e4f81f-b6fe-44d2-9a5b-8b8e4c2675d2
+langcode: en
+status: true
+dependencies: {  }
+name: Speciality
+vid: speciality
+description: null
+weight: 0
+new_revision: false

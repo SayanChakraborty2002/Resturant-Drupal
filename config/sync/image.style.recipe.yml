@@ -1,0 +1,14 @@
+uuid: f3da3214-7286-4471-93ae-6c2f7cf89d31
+langcode: en
+status: true
+dependencies: {  }
+name: recipe
+label: 'recipe '
+effects:
+  55499f9f-89e6-4bf8-8112-3737973216c1:
+    uuid: 55499f9f-89e6-4bf8-8112-3737973216c1
+    id: image_resize
+    weight: 1
+    data:
+      width: 400
+      height: 200

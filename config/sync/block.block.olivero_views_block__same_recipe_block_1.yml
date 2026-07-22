@@ -1,0 +1,30 @@
+uuid: b2724492-0916-40c8-9d74-a8042171ede4
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.same_recipe
+  module:
+    - system
+    - views
+  theme:
+    - olivero
+id: olivero_views_block__same_recipe_block_1
+theme: olivero
+region: sidebar
+weight: 0
+provider: null
+plugin: 'views_block:same_recipe-block_1'
+settings:
+  id: 'views_block:same_recipe-block_1'
+  label: 'Similar Recipes'
+  label_display: visible
+  provider: views
+  context_mapping: {  }
+  views_label: 'Similar Recipes'
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/recipes/*'

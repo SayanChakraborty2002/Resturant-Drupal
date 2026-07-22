@@ -1,0 +1,23 @@
+uuid: 5b9780c1-12b3-4f05-9c4e-504edea0bf96
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.recipes
+  module:
+    - node
+id: recipes
+label: Recipes
+type: 'canonical_entities:node'
+pattern: '/recipes/[node:title]'
+selection_criteria:
+  ccf7fa8e-eb0b-47b0-b34c-3cb8fd271b54:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      recipes: recipes
+selection_logic: and
+weight: -5
+relationships: {  }

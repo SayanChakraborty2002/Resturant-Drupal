@@ -1,0 +1,30 @@
+uuid: 8b21b2bc-c534-4d36-b395-d8a2097ac3e1
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - file
+    - image
+id: block_content.field_banner
+field_name: field_banner
+entity_type: block_content
+type: image
+settings:
+  target_type: file
+  display_field: false
+  display_default: true
+  uri_scheme: public
+  default_image:
+    uuid: ae9fc32b-e956-40c3-9d9d-0f039d04d3b6
+    alt: ''
+    title: ''
+    width: 176
+    height: 148
+module: image
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

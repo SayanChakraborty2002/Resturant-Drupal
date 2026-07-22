@@ -1,0 +1,26 @@
+uuid: 75657a12-21f4-491c-b5a6-5bba1a7e5917
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.about_banner.field_about_banner_image
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.about_banner
+  module:
+    - image
+id: paragraph.about_banner.default
+targetEntityType: paragraph
+bundle: about_banner
+mode: default
+content:
+  field_about_banner_image:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

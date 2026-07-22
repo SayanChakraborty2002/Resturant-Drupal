@@ -1,0 +1,35 @@
+uuid: 0582183f-2247-42fa-b44e-67798f1394e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_banner
+    - node.type.page
+  module:
+    - entity_reference_revisions
+id: node.page.field_banner
+field_name: field_banner
+entity_type: node
+bundle: page
+label: 'About Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles: null
+    negate: 0
+    target_bundles_drag_drop:
+      about_banner:
+        weight: 4
+        enabled: false
+      chef_banner:
+        weight: 5
+        enabled: false
+      home_page_banner:
+        weight: 6
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,10 @@
+uuid: cb92ec19-1d18-459b-b7d4-9f72f7380c37
+langcode: en
+status: true
+dependencies: {  }
+id: home_page_banner
+label: 'Home Page Banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

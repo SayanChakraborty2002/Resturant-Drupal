@@ -1,0 +1,14 @@
+uuid: dbaf427f-44a4-4bf0-b39d-84b19b6cdb7d
+langcode: en
+status: true
+dependencies: {  }
+name: banner_image
+label: 'Banner Image'
+effects:
+  8e603671-252b-42bd-9c94-cc1bfb42f458:
+    uuid: 8e603671-252b-42bd-9c94-cc1bfb42f458
+    id: image_resize
+    weight: 1
+    data:
+      width: 1400
+      height: 420

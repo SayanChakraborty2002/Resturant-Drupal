@@ -1,0 +1,36 @@
+uuid: b5b37244-a43b-45f8-af13-567eb58ba1de
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.chef_banner.field_chef_banner
+    - field.field.paragraph.chef_banner.field_quote
+    - image.style.slick_media
+    - paragraphs.paragraphs_type.chef_banner
+  module:
+    - image
+id: paragraph.chef_banner.default
+targetEntityType: paragraph
+bundle: chef_banner
+mode: default
+content:
+  field_chef_banner:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: slick_media
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_quote:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

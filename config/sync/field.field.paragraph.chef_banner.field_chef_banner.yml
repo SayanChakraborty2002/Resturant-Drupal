@@ -1,0 +1,38 @@
+uuid: 54553154-5e0a-475d-be43-3031fd64be9e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_chef_banner
+    - paragraphs.paragraphs_type.chef_banner
+  module:
+    - image
+id: paragraph.chef_banner.field_chef_banner
+field_name: field_chef_banner
+entity_type: paragraph
+bundle: chef_banner
+label: 'Chef Banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: '2 MB'
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

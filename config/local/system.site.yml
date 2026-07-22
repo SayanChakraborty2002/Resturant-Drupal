@@ -6,9 +6,9 @@ name: 'Local Kitchen Recipe Hub'
 mail: admin@example.com
 slogan: ''
 page:
-  403: ''
-  404: ''
-  front: /node
+  403: /node/3
+  404: /node/2
+  front: /node/18
 admin_compact_mode: false
 weight_select_max: 100
 default_langcode: en

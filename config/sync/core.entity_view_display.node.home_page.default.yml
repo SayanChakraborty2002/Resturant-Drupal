@@ -1,0 +1,93 @@
+uuid: 95ae88fa-3c6d-42a5-9033-02fd55feefbf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.home_page.field_featured_chefs
+    - field.field.node.home_page.field_home_banner
+    - node.type.home_page
+  module:
+    - layout_builder
+    - layout_discovery
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: true
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          2b916ba3-904c-45f9-a5eb-e9b298c8dfc8:
+            uuid: 2b916ba3-904c-45f9-a5eb-e9b298c8dfc8
+            region: content
+            configuration:
+              id: 'extra_field_block:node:home_page:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 0
+            additional: {  }
+          1b44dfff-995f-4226-9a14-aaac172bbb75:
+            uuid: 1b44dfff-995f-4226-9a14-aaac172bbb75
+            region: content
+            configuration:
+              id: 'field_block:node:home_page:field_home_banner'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: slick_paragraphs_vanilla
+                label: hidden
+                settings:
+                  optionset: default
+                  view_mode: default
+                  cache: 0
+                  admin_uri: '/admin/structure/types/manage/home_page/display?ajax_form=1&_wrapper_format=drupal_ajax&_wrapper_format=drupal_ajax'
+                  use_lb: false
+                  use_theme_field: false
+                  skin: ''
+                  overridables:
+                    arrows: '0'
+                    autoplay: '0'
+                    dots: '0'
+                    draggable: '0'
+                    infinite: '0'
+                    mouseWheel: '0'
+                    randomize: '0'
+                    variableWidth: '0'
+                  override: false
+                  skin_arrows: ''
+                  skin_dots: ''
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          1dd68438-937b-4783-a326-63b376f8eee6:
+            uuid: 1dd68438-937b-4783-a326-63b376f8eee6
+            region: content
+            configuration:
+              id: 'field_block:node:home_page:field_featured_chefs'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_entity_view
+                label: above
+                settings:
+                  view_mode: teaser
+                  link: false
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+        third_party_settings: {  }
+id: node.home_page.default
+targetEntityType: node
+bundle: home_page
+mode: default
+content: {  }
+hidden:
+  field_featured_chefs: true
+  field_home_banner: true
+  links: true
